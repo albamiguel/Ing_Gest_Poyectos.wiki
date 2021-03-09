@@ -1,7 +1,7 @@
 Somos el equipo de trabajo GIS^2 de la Universidad de Burgos del Grado de Ingeniería de la Salud
 
 ** Nombre de los participantes y referencia al usuario de Github (ej @EstrellaMorales) **
-Lorena González Martínez @lorenaagm
+Lorena González Martínez @lorenaagm \n
 Guillermo Hierro Fernández @Guillehf01
 Alba Miguel Pastor @albamiguel
 Noelia Pérez Gómez @noeliapg
