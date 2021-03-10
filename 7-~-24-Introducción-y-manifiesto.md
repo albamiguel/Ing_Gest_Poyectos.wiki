@@ -1,10 +1,10 @@
-Resumen de contenidos
+**Resumen de contenidos**
 
-Glosario de términos
+**Glosario de términos**
 
-Diagrama conceptual
+**Diagrama conceptual**
 
-Preguntas de comprensión
+**Preguntas de comprensión**
 
 
-Enlaces de interés de la página 
+**Enlaces de interés de la página **
