@@ -1,4 +1,5 @@
 ****Resumen de contenidos****
+
 GESTIÓN DE PROYECTOS DE SOFTWARE
 Como resultado de la “crisis del software” acaecida en 1968, surge una estrategia que pretende dar solución a los problemas de programación del momento: la gestión predictiva.
 Desde su primer planteamiento comenzaron a aparecer opositores, que pusieron en tela de juicio la rigidez y fuerte dependencia de planificación que esta postulaba, los cuales fueron aumentando a mediados de los años 90, hasta principios del siglo XXI.
