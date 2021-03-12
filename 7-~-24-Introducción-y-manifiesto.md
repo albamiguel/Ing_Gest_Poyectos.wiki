@@ -31,9 +31,9 @@ Buscando así, mejores métodos para desarrollar Software, haciéndolo y ayudand
 
 2. ¿Cómo es la gestión de un proyecto?
 
-3. ¿Qué es el Scrum? ¿Cuáles son sus características?
+_3. ¿Qué es el Scrum? ¿Cuáles son sus características?_
 
-4. ¿Cuál es el punto de vista del Manifiesto ágil frente a la documentación?
+_4. ¿Cuál es el punto de vista del Manifiesto ágil frente a la documentación?_
 
 5. Gestión evolutiva : ingeniería concurrente y agilidad
 
