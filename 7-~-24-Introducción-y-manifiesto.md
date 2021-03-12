@@ -10,7 +10,7 @@ Finalmente, en 2001 culmina el conflicto, cuando Kent Beck reúne a 17 profesion
 Las cuatro ideas principales que “El Manifiesto Ágil” defiende, y que constituyen los pilares de la ingeniería del software en la actualidad son:
 -	Priorizar el talento y creatividad de los individuos, así como la interacción entre ellos, por encima de los procesos y herramientas. 
 -	Prevalencia por el software que funciona, sobre la documentación exhaustiva que consume tiempo y trabajo, y no aporta valor al producto final.
--	Anteponer la colaboración con el cliente a la negociación.
+-	Anteponer la colaboración con el cliente a la negociación contractual.
 -	 Respuesta rápida al cambio, permitiendo la anticipación y redirección del proyecto, frente al seguimiento de un plan.
 
 ****Glosario de términos****
