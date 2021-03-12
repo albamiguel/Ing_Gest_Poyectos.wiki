@@ -1,8 +1,11 @@
 ****Resumen de contenidos****
 
 GESTIÓN DE PROYECTOS DE SOFTWARE
+
 Como resultado de la “crisis del software” acaecida en 1968, surge una estrategia que pretende dar solución a los problemas de programación del momento: la gestión predictiva.
+
 Desde su primer planteamiento comenzaron a aparecer opositores, que pusieron en tela de juicio la rigidez y fuerte dependencia de planificación que esta postulaba, los cuales fueron aumentando a mediados de los años 90, hasta principios del siglo XXI.
+
 Finalmente, en 2001 culmina el conflicto, cuando Kent Beck reúne a 17 profesionales del software y se redacta “El Manifiesto Ágil”, quedando la gestión predictiva más orientada al uso en empresas de manufactura industrial, y la metodología ágil a la ingeniería del software.
 Las cuatro ideas principales que “El Manifiesto Ágil” defiende, y que constituyen los pilares de la ingeniería del software en la actualidad son:
 -	Priorizar el talento y creatividad de los individuos, así como la interacción entre ellos, por encima de los procesos y herramientas. 
@@ -31,9 +34,9 @@ Buscando así, mejores métodos para desarrollar Software, haciéndolo y ayudand
 
 2. ¿Cómo es la gestión de un proyecto?
 
-_3. ¿Qué es el Scrum? ¿Cuáles son sus características?_
+3. ¿Qué es el Scrum? ¿Cuáles son sus características?
 
-_4. ¿Cuál es el punto de vista del Manifiesto ágil frente a la documentación?_
+4. ¿Cuál es el punto de vista del Manifiesto ágil frente a la documentación?
 
 5. Gestión evolutiva : ingeniería concurrente y agilidad
 
