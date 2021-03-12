@@ -6,7 +6,8 @@
 
 ****Preguntas de comprensión****
 
-1. ¿Qué es el manifiesto ágil? Indica cuáles son sus 4 valores.
+**1. ¿Qué es el manifiesto ágil? Indica cuáles son sus 4 valores.**
+
 
 2. ¿Cómo es la gestión de un proyecto?
 
