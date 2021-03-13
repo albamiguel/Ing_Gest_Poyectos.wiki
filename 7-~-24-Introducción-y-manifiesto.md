@@ -48,4 +48,23 @@ Puede llevarse a cabo con producción basada en procesos (ingeniería concurrent
 
 Las diferencias entre ellas son que la ingeniería ocurrente emplea recursos propios de la gestión ágil, esto es, solapamiento de fases de desarrollo, equipos multidisciplinares e iteraciones frecuentes de mejora. Además, se centra en la calidad de los procesos. En cambio, la agilidad, reduce o elimina tareas administrativo burocráticas que no aportan valor al producto o al sistema de desarrollo. Se centra en el conocimiento tácito de las personas, en la cultura y el talento.
 
-****Enlaces de interés de la página****
+****Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)****
+
+Enlaces básicos para completar la introducción:
+
+1. https://www.agilealliance.org/agile101/
+2. https://www.agilealliance.org/agile101/the-agile-manifesto/
+3. https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/
+4. https://www.agilealliance.org/glossary/scrum/
+
+Enlaces complementarios para el desarrollo del proyecto, forma de trabajar y conocimiento:
+
+5. https://www.agilealliance.org/glossary/atdd/
+6. https://www.agilealliance.org/glossary/bdd/
+7. https://www.agilealliance.org/glossary/kanban/
+
+Enlaces complementarios para el desarrollo de software ágil:
+
+8. https://www.agilealliance.org/glossary/daily-meeting/
+9. https://www.agilealliance.org/glossary/poker/
+10. https://www.agilealliance.org/glossary/sprint-planning/
