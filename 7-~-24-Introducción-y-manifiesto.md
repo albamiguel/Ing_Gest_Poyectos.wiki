@@ -32,15 +32,15 @@ Buscando así, mejores métodos para desarrollar Software, haciéndolo y ayudand
 
          * Más la respuesta al cambio que el seguimiento de un plan.
 
-2. ¿Cómo es la gestión de un proyecto?
+_2. ¿Cómo es la gestión de un proyecto?_
 
 Para definir la gestión de proyectos utilizaremos tres conceptos. El primero, el desarrollo del proyecto. Por un lado, podemos hacerlo de forma completa y detallada desde el principio del proyecto y, por otro lado, de forma incremental, es decir, empleando técnicas para lograr un desarrollo continuo que se va entregando frecuentemente al cliente. Respecto al trabajo puede ser secuencial (en cascada), que divide el trabajo en fases o también puede ser concurrente, que solapa en el tiempo las diferentes fases. Por último, tenemos el conocimiento, que puede ser una producción basada en procesos donde el conocimiento es explicito o basada en las personas que el conocimiento es táctico.
 
-3. ¿Qué es el Scrum? ¿Cuáles son sus características?
+_3. ¿Qué es el Scrum? ¿Cuáles son sus características?_
 
-4. ¿Cuál es el punto de vista del Manifiesto ágil frente a la documentación?
+_4. ¿Cuál es el punto de vista del Manifiesto ágil frente a la documentación?_
 
-5. ¿Qué es la gestión evolutiva? ¿Cuáles son las diferencias entre ingeniera concurrente y agilidad?
+_5. ¿Qué es la gestión evolutiva? ¿Cuáles son las diferencias entre ingeniera concurrente y agilidad?_
 
 El modelo de gestión evolutiva tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua. 
 
