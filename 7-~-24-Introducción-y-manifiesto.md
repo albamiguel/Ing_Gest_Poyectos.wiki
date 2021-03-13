@@ -43,7 +43,9 @@ Para definir la gestión de proyectos utilizaremos tres conceptos. El primero, e
 5. ¿Qué es la gestión evolutiva? ¿Cuáles son las diferencias entre ingeniera concurrente y agilidad?
 
 El modelo de gestión evolutiva tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua. 
+
 Puede llevarse a cabo con producción basada en procesos (ingeniería concurrente) o con producción basada en personas (agilidad). 
+
 Las diferencias entre ellas son que la ingeniería ocurrente emplea recursos propios de la gestión ágil, esto es, solapamiento de fases de desarrollo, equipos multidisciplinares e iteraciones frecuentes de mejora. Además, se centra en la calidad de los procesos. En cambio, la agilidad, reduce o elimina tareas administrativo burocráticas que no aportan valor al producto o al sistema de desarrollo. Se centra en el conocimiento tácito de las personas, en la cultura y el talento.
 
 ****Enlaces de interés de la página****
