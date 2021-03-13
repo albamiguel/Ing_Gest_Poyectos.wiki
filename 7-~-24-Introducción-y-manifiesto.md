@@ -38,6 +38,17 @@ Para definir la gestión de proyectos utilizaremos tres conceptos. El primero, e
 
 _3. ¿Qué es el Scrum? ¿Cuáles son sus características?_
 
+Scrum es un modelo de desarrollo ágil que se caracteriza por:
+
+  • Equipos autónomos y autogestionados que comparten su conocimiento de forma abierta y aprenden juntos. 
+
+  • Una estrategia de desarrollo incremental, en lugar de la planificación completa del producto. 
+
+  • Basar la calidad del resultado en el conocimiento tácito de las personas y su creatividad; no en la calidad de los procesos empleados.
+
+  • Solapar las diferentes fases del desarrollo, en lugar de realizarlas una tras otra en un ciclo secuencial o «de cascada».
+
+
 _4. ¿Cuál es el punto de vista del Manifiesto ágil frente a la documentación?_
 
 _5. ¿Qué es la gestión evolutiva? ¿Cuáles son las diferencias entre ingeniera concurrente y agilidad?_
