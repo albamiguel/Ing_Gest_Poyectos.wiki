@@ -20,12 +20,15 @@ Las cuatro ideas principales que “El Manifiesto Ágil” defiende, y que const
 En el mapa conceptual que aparecerá a continuación aparecen cuatro apartados diferentes que subdividen el temario para hacer más fácil su comprensión. Hay una imagen donde se muestra ampliado cada uno de estos apartados.
 
 **Esquema general:**
+
 ![](https://github.com/albamiguel/Ing_Gest_Poyectos/blob/main/ESQUEMA%20GENERAL%20GESTI%C3%93N%20DE%20PROYECTOS%20SOFTWARE%20TRABAJO%20GRUPAL%2012-03-21.PNG)
 
 **Apartado introducción:**
+
 ![](https://github.com/albamiguel/Ing_Gest_Poyectos/blob/main/INTRODUCCI%C3%93N.PNG)
 
 **Apartado manifiesto ágil:**
+
 ![](https://github.com/albamiguel/Ing_Gest_Poyectos/blob/main/MANIFIESTO%20AGIL.PNG)
 
 **Apartado scrum:**
@@ -33,6 +36,7 @@ En el mapa conceptual que aparecerá a continuación aparecen cuatro apartados d
 ![](https://github.com/albamiguel/Ing_Gest_Poyectos/blob/main/SCRUM.PNG)
 
 **Apartado clasificación gestión de proyectos:**
+
 ![](https://github.com/albamiguel/Ing_Gest_Poyectos/blob/main/GESTION%20DE%20PROYECTOS%201.PNG)
 ![](https://github.com/albamiguel/Ing_Gest_Poyectos/blob/main/GESTION%20DE%20PROYECTOS%202.PNG)
 
