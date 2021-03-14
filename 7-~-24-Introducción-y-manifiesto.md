@@ -19,7 +19,7 @@ Las cuatro ideas principales que “El Manifiesto Ágil” defiende, y que const
 
 En el mapa conceptual que aparecerá a continuación aparecen cuatro apartados diferentes que subdividen el temario para hacer más fácil su comprensión. Hay una imagen donde se muestra ampliado cada uno de estos apartados.
 
-** - Esquema general:**
+ - **Esquema general:**
 
 ![](https://github.com/albamiguel/Ing_Gest_Poyectos/blob/main/ESQUEMA%20GENERAL%20GESTI%C3%93N%20DE%20PROYECTOS%20SOFTWARE%20TRABAJO%20GRUPAL%2012-03-21.PNG)
 
