@@ -52,6 +52,9 @@ El origen de la palabra se encuentra en un ámbito muy alejado del de la gestió
 
 _4. ¿Cuál es el punto de vista del Manifiesto ágil frente a la documentación?_
 
+El Manifiesto Ágil considera inútil la documentación innecesaria. Los documentos nos permiten registrar y comunicar información relevante para el proyecto. Además, pueden llegar a ser obligatorios por diferentes cuestiones legales o normativas. La relevancia de la documentación debe ser menor que la del producto, ya que poder anticipar cómo funcionará el producto final observando prototipos y partes ya terminadas supone un feedback estimulante que genera ideas imposibles de concebir en un primer momento. Es por eso por lo que elaborar un documento de requisitos muy detallado antes de empezar supone a menudo una pérdida de tiempo. A la documentación le falta la riqueza y producción de valor que se logra con la comunicación directa y la interacción con prototipos del producto. Además, entorpece y crea barreras burocráticas entre departamentos e individuos.
+Por eso, se debe reducir al mínimo indispensable el uso de documentación; siendo lo ideal eliminar toda aquella documentación que consuma trabajo sin aportar un valor directo al producto.
+
 _5. ¿Qué es la gestión evolutiva? ¿Cuáles son las diferencias entre ingeniera concurrente y agilidad?_
 
 El modelo de gestión evolutiva tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua. 
