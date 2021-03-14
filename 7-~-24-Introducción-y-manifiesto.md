@@ -33,7 +33,7 @@ Apartado scrum:
 
 Apartado clasificación gestión de proyectos:
 ![](https://github.com/albamiguel/Ing_Gest_Poyectos/blob/main/GESTION%20DE%20PROYECTOS%201.PNG)
-![](https://github.com/albamiguel/Ing_Gest_Poyectos/blob/main/GESTION%20DE%20PROYECTOS%202.PNG)
+
 
 
 ****Preguntas de comprensión****
