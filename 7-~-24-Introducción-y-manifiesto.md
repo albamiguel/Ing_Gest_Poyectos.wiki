@@ -16,6 +16,7 @@ Las cuatro ideas principales que “El Manifiesto Ágil” defiende, y que const
 ****Glosario de términos****
 
 ****Diagrama conceptual****
+
 En el mapa conceptual que aparecerá a continuación aparecen cuatro apartados diferentes que subdividen el temario para hacer más fácil su comprensión. Hay una imagen donde se muestra ampliado cada uno de estos apartados.
 
 
