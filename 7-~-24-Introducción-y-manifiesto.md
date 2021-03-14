@@ -48,6 +48,7 @@ Scrum es un modelo de desarrollo ágil que se caracteriza por:
 
       • Solapar las diferentes fases del desarrollo, en lugar de realizarlas una tras otra en un ciclo secuencial o «de cascada».
 
+El origen de la palabra se encuentra en un ámbito muy alejado del de la gestión de proyectos: en el deporte, el rugby. Ahora bien, para lo que a nosotros nos interesa, tenemos que desplazarnos al Japón de los 80, cuando dos investigadores identificaron una novedosa forma de desarrollo en las empresas de manufactura industrial que estaban obteniendo los mejores resultados de innovación y tiempo de salida al mercado. Compararon su forma de trabajo en equipos autoorganizados con el avance en formación de los jugadores de rugby, de ahí el término. El espíritu original del Scrum, se mantiene: las prácticas deben ayudar a equipos a autogestionarse y mantener un flujo de avance continuo, produciendo resultados de forma iterativa y frecuente. 
 
 _4. ¿Cuál es el punto de vista del Manifiesto ágil frente a la documentación?_
 
