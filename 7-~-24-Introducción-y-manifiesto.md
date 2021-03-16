@@ -15,6 +15,15 @@ Las cuatro ideas principales que “El Manifiesto Ágil” defiende, y que const
 
 ****Glosario de términos****
 
+- **Reuniones retrospectivas** (pág 18): La reunión retrospectiva es aquella que se realiza al final del sprint. El objetivo de la reunión es instaurar un espacio para la mejora continua del proceso para mejorar el rendimiento, la velocidad y la calidad.
+- **DoR (Definition of Ready)** (pág 18): Podemos definir el DoR como un acuerdo de trabajo entre el equipo y el propietario del producto sobre lo que significa estar preparado. 
+Es un criterio de entrada para planificar una historia en un sprint, una forma de que el propietario de un producto indique un PBI del Product Backlog como listo para trabajar en el sprint.
+- _**Story Map**_ (pág 18): Se trata de una técnica desarrollada por Jeff Patton, muy utilizada en proyectos Scrum, que permite generar requisitos de forma colaborativa al Product Owner junto a las personas usuarias y al resto del Equipo de Desarrollo.
+- _**Timeboxing**_ (pág 20): Es una técnica empleada en Scrum para limitar la duración de todos sus eventos. Una vez superado el tiempo establecido y conocido por todos los asistentes, el evento en curso debe finalizar. 
+Esta técnica de gestión del tiempo establece la duración máxima de un evento para evitar generar overthinking, parálisis por análisis y en definitiva desperdicio. Con esta limitación temporal el Scrum Team se compromete y enfoca en cumplir los objetivos establecidos en la sesión.
+Además, la utilización de esta técnica permite gestionar mejor los hábitos del equipo y la coordinación de agendas durante cada sprint, al conocer de antemano los slots de tiempo necesarios que van a ser invertidos por el equipo.
+
+
 ****Diagrama conceptual****
 
 En el mapa conceptual que aparecerá a continuación encontramos cuatro apartados diferentes que subdividen el temario para hacer más fácil su comprensión. Hay imágenes donde se muestran ampliados cada uno de estos apartados.
