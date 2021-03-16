@@ -10,6 +10,8 @@ Somos el equipo de trabajo GI(S)^2 de la Universidad de Burgos del Grado de Inge
 
 * Jacinto Pérez Oller @jaciperez
 
+*Fernando Revilla Val    @revillafer15
+
 * Gonzalo San Mamés Martín @gonsanmames
 
 * Julia Usón Zuazo @JuliaUson
