@@ -17,7 +17,7 @@ Las cuatro ideas principales que “El Manifiesto Ágil” defiende, y que const
 - **Gestión de proyectos predictiva** (pág 7): La gestión de proyectos predictiva es la disciplina que trata de la planificación, organización, seguimiento y control de los aspectos de un proyecto para alcanzar los objetivos de este de forma segura y satisfaciendo las especificaciones definidas de plazo y coste. Se basa en la planificación, el seguimiento y el control.
 - **Gestión ágil** (pág 7): La gestión ágil de proyectos es un enfoque iterativo para planificar y guiar los procesos del proyecto. Conjunto de metodologías para el desarrollo de proyectos que precisan de una especial rapidez y flexibilidad en su proceso.
 - **Manifiesto Ágil** (pág 11): Escrito que resume los principios sobre los que se basan los métodos alternativos en cuatro postulados.
-- **Gestión de proyectos ortodoxa** (pág 15): tipo de planificación y control del trabajo que evita desviaciones del plan.
+- **Gestión de proyectos ortodoxa** (pág 15): Tipo de planificación y control del trabajo que evita desviaciones del plan.
 
 
 - **Reuniones retrospectivas** (pág 18): La reunión retrospectiva es aquella que se realiza al final del sprint. El objetivo de la reunión es instaurar un espacio para la mejora continua del proceso para mejorar el rendimiento, la velocidad y la calidad.
