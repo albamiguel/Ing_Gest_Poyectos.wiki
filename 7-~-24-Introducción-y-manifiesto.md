@@ -13,7 +13,7 @@ Las cuatro ideas principales que “El Manifiesto Ágil” defiende, y que const
 -	Anteponer la colaboración con el cliente a la negociación contractual.
 -	 Respuesta rápida al cambio, permitiendo la anticipación y redirección del proyecto, frente al seguimiento de un plan.
 
-El origen de la palabra scrum proviene del deporte 'rugby', y viene dado por un modelo de desarrollo ágil caracterizado principalmente por:
+En relación con la palabra Scrum, cuyo origen proviene del deporte 'rugby', viene dado por un modelo de desarrollo ágil caracterizado principalmente por:
 - Una estrategia de desarrollo incremental.
 - Equipos autónomos que comparten su conocimiento de forma abierta y aprenden juntos.
 
