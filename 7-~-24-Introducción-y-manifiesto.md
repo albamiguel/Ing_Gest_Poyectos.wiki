@@ -13,6 +13,33 @@ Las cuatro ideas principales que “El Manifiesto Ágil” defiende, y que const
 -	Anteponer la colaboración con el cliente a la negociación contractual.
 -	 Respuesta rápida al cambio, permitiendo la anticipación y redirección del proyecto, frente al seguimiento de un plan.
 
+El origen de la palabra scrum proviene del deporte 'rugby', y viene dado por un modelo de desarrollo ágil caracterizado principalmente por:
+- Una estrategia de desarrollo incremental.
+- Equipos autónomos que comparten su conocimiento de forma abierta y aprenden juntos.
+
+En cuanto a la gestión de proyectos, para mejorar la calidad y eficiencia de estos, se han desarrollado una serie de conceptos y modelos.
+
+Los tres primeros conceptos son: el desarrollo, el trabajo y el conocimiento.
+
+
+**1. Desarrollo**: El desarrollo puede darse de manera completa, cuando la descripción de lo que se desea obtener está disponible al inicio del proyecto, o incremental, cuando la descripción completa de lo que se desea obtener no está disponible al inicio.
+
+**2. Trabajo**: La forma de trabajar puede ser secuencial, cuando divide el trabajo en fases, o concurrente cuando solapa en el tiempo las diferentes fases.
+
+**3. Conocimiento**: Los diferentes modelos pueden ubicar el conocimiento, en una producción basada en procesos, cuando el conocimiento es explícito y la calidad del resultado se encuentra en los procesos y la tecnología empleada, o en una producción basada en las personas, cuando el conocimiento es tácito y la calidad del resultado depende de la experiencia de los miembros de la organización.
+
+Y en cuanto a los modelos, podemos destacar a la gestión predictiva y a la gestión evolutiva.
+
+- Gestión predictiva: tiene como objetivo ofrecer resultados predecibles, el tipo de desarrollo es completo y se emplean prácticas de planificación tradicional.
+
+- Gestión evolutiva: a diferencia de la gestión predictiva, este, tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua. Por otro lado, emplea una estrategia de solapamiento de las fases de trabajo y desarrollo incremental. Además, puede llevarse a cabo con una producción basada en una ingeniería concurrente o con una producción basada en la agilidad.
+
+
+
+
+
+
+
 ****Glosario de términos****
 - **Gestión de proyectos predictiva** (pág 7): La gestión de proyectos predictiva es la disciplina que trata de la planificación, organización, seguimiento y control de los aspectos de un proyecto para alcanzar los objetivos de este de forma segura y satisfaciendo las especificaciones definidas de plazo y coste. Se basa en la planificación, el seguimiento y el control.
 - **Gestión ágil** (pág 7): La gestión ágil de proyectos es un enfoque iterativo para planificar y guiar los procesos del proyecto. Conjunto de metodologías para el desarrollo de proyectos que precisan de una especial rapidez y flexibilidad en su proceso.
