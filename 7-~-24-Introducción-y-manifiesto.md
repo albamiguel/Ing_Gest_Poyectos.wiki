@@ -30,9 +30,9 @@ Los tres primeros conceptos son: el desarrollo, el trabajo y el conocimiento.
 
 Y en cuanto a los modelos, podemos destacar a la gestión predictiva y a la gestión evolutiva.
 
-- Gestión predictiva: tiene como objetivo ofrecer resultados predecibles, el tipo de desarrollo es completo y se emplean prácticas de planificación tradicional.
+- Gestión predictiva: Tiene como objetivo ofrecer resultados predecibles, el tipo de desarrollo es completo y se emplean prácticas de planificación tradicional.
 
-- Gestión evolutiva: a diferencia de la gestión predictiva, este, tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua. Por otro lado, emplea una estrategia de solapamiento de las fases de trabajo y desarrollo incremental. Además, puede llevarse a cabo con una producción basada en una ingeniería concurrente o con una producción basada en la agilidad.
+- Gestión evolutiva: A diferencia de la gestión predictiva, este, tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua. Por otro lado, emplea una estrategia de solapamiento de las fases de trabajo y desarrollo incremental. Además, puede llevarse a cabo con una producción basada en una ingeniería concurrente o con una producción basada en la agilidad.
 
 
 
