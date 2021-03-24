@@ -1,6 +1,6 @@
 ****Resumen de contenidos****
 
-GESTIÓN DE PROYECTOS DE SOFTWARE
+*GESTIÓN DE PROYECTOS DE SOFTWARE*
 
 Como resultado de la “crisis del software” acaecida en 1968, surge una estrategia que pretende dar solución a los problemas de programación del momento: la gestión predictiva.
 
